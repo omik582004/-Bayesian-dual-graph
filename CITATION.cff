@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using these analyses."
+title: "Bayesian Dual-Graph Modeling of Information Loss in Spatio-Temporal Monitoring Networks"
+type: software
+authors:
+  - family-names: Karimi
+    given-names: Omid
+    affiliation: Semnan University
+  - family-names: Hosseini
+    given-names: Fatemeh
+    affiliation: Semnan University
+repository-code: "https://github.com/omik582004/bayesian-dual-graph"
